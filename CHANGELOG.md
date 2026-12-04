@@ -26,14 +26,14 @@ All notable changes to this project will be documented in this file.
 
 ## [0.2.1] - 2026-11-13
 
-### Changed
+### Changed in 0.2.1
 
 - Dropped the redundant `run_install` option from the CI
 - Sent a `Referrer-Policy` header
 
 ## [0.2.0] - 2026-06-15
 
-### Changed
+### Changed in 0.2.0
 
 - Migrated from vanilla JS/HTML/CSS to React 19 + TypeScript + Vite — users get a fully reactive UI with live preview as they type
 - Replaced ESLint with oxlint for significantly faster linting
@@ -41,7 +41,7 @@ All notable changes to this project will be documented in this file.
 - URL state persistence now uses base64 encoding for shareable rule configurations
 - Upgraded dependency management to pnpm workspace
 
-### Added
+### Added in 0.2.0
 
 - Regex rules UI: add, remove, enable/disable individual rules with live output
 - Typewriter heading animation using Framer Motion
@@ -49,7 +49,7 @@ All notable changes to this project will be documented in this file.
 - Custom markdown linter CLI (`src/bin/lint.cli.ts`) for enforcing doc conventions
 - Unique build mark Vite plugin that injects a git-based identifier into build artifacts
 
-### Fixed
+### Fixed in 0.2.0
 
 - Rule ID collision bug: dynamically added rules now use `crypto.randomUUID()` instead of index-based IDs
 - CSS class typo in typewriter heading (`lg:text:3xl` → `lg:text-3xl`)
