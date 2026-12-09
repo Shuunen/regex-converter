@@ -2,3 +2,6 @@ allowBuilds:
   bun: true
 minimumReleaseAgeExclude:
   - knip@6.45.0
+  - framer-motion@15.0.2
+  - motion-dom@15.0.2
+  - motion@15.0.2
