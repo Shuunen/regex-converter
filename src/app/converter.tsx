@@ -11,10 +11,12 @@ function getSearchParams(): URLSearchParams {
   return globalThis.URLSearchParams === undefined ? new globalThis.window.URLSearchParams(globalThis.location.search) : new globalThis.URLSearchParams(globalThis.location.search)
 }
 
+const escapedDotPattern = String.raw`\.`
+
 export function Converter() {
   const [input, setInput] = useState(sampleInput),
     defaultRules: Rule[] = [
-      { enabled: true, id: useId(), pattern: String.raw`\.`, replacement: '🐱' },
+      { enabled: true, id: useId(), pattern: escapedDotPattern, replacement: '🐱' },
       { enabled: true, id: useId(), pattern: 'right', replacement: '' },
       { enabled: false, id: useId(), pattern: '([A-Z])', replacement: '- $1' },
       { enabled: false, id: useId(), pattern: '', replacement: '' },

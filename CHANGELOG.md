@@ -18,6 +18,9 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Update the dependencies, pnpm to 12.28.0 and Node to 26.15.0
+- Turn off the oxlint `vitest/padding-around-all` and `vitest/padding-around-expect-groups` rules and move the default dot pattern out of the converter component
+- Override `glob` and `minimatch` under vite-plugin-pwa to fix 4 moderate advisories
 - Update `motion` to 15
 - Make the app icons from `public/logo.svg` with `build:assets`, full-bleed in the theme color, and list them in the web manifest with absolute paths
 - Add the repo-check schema to its config
