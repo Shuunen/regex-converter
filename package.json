@@ -27,7 +27,7 @@
     "bun": "^1.4.5",
     "clsx": "^2.1.1",
     "happy-dom": "^21.0.4",
-    "knip": "~6.53.0",
+    "knip": "~6.55.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
@@ -48,7 +48,7 @@
   ],
   "license": "GPL-3.0",
   "name": "@shuunen/regex-converter",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "private": true,
   "repository": {
     "type": "git",
